@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../styles/login.css" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gs.hexagonaldemo.primerproyecto.controller.LoginController">
+   <children>
+      <VBox layoutX="-1.0" prefHeight="602.0" prefWidth="200.0" styleClass="login_logo_container">
+         <children>
+            <Label text="Login" textFill="#fffcfc">
+               <font>
+                  <Font name="Consolas Bold" size="36.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox alignment="CENTER" layoutX="211.0" layoutY="14.0" prefHeight="573.0" prefWidth="380.0" style="-fx-padding: 10;">
+         <children>
+            <Label text="Chouse your account">
+               <font>
+                  <Font name="Consolas" size="24.0" />
+               </font>
+            </Label>
+            <ComboBox prefWidth="150.0">
+               <padding>
+                  <Insets bottom="10.0" top="10.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin></ComboBox>
+            <Label layoutX="10.0" layoutY="10.0" text="Account Name">
+               <font>
+                  <Font name="Consolas" size="24.0" />
+               </font>
+            </Label>
+            <TextField style="-fx-pref-height: 35;">
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin></TextField>
+            <Label text="Password">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <TextField style="-fx-pref-height: 35;">
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin></TextField>
+            <Button defaultButton="true" mnemonicParsing="false" prefWidth="500" style="-fx-background-color: #132A13;" text="Login" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="DEFAULT" />
+               </cursor>
+               <font>
+                  <Font size="25.0" />
+               </font>
+            </Button>
+            <Label styleClass="error_label" text="Error" textFill="RED">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
