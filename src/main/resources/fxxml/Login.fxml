@@ -24,7 +24,7 @@
                   <Font name="Consolas" size="24.0" />
                </font>
             </Label>
-            <ComboBox prefWidth="150.0">
+            <ComboBox fx:id="accountTypeChoose" prefWidth="150.0">
                <padding>
                   <Insets bottom="10.0" top="10.0" />
                </padding>
@@ -36,7 +36,7 @@
                   <Font name="Consolas" size="24.0" />
                </font>
             </Label>
-            <TextField style="-fx-pref-height: 35;">
+            <TextField fx:id="accountNameInput" style="-fx-pref-height: 35;">
                <VBox.margin>
                   <Insets bottom="10.0" top="10.0" />
                </VBox.margin></TextField>
@@ -45,11 +45,11 @@
                   <Font size="36.0" />
                </font>
             </Label>
-            <TextField style="-fx-pref-height: 35;">
+            <TextField fx:id="passwordInput" style="-fx-pref-height: 35;">
                <VBox.margin>
                   <Insets bottom="10.0" top="10.0" />
                </VBox.margin></TextField>
-            <Button defaultButton="true" mnemonicParsing="false" prefWidth="500" style="-fx-background-color: #132A13;" text="Login" textFill="WHITE">
+            <Button fx:id="loginBtn" defaultButton="true" mnemonicParsing="false" prefWidth="500" style="-fx-background-color: #132A13;" text="Login" textFill="WHITE">
                <cursor>
                   <Cursor fx:constant="DEFAULT" />
                </cursor>
@@ -57,9 +57,9 @@
                   <Font size="25.0" />
                </font>
             </Button>
-            <Label styleClass="error_label" text="Error" textFill="RED">
+            <Label fx:id="errorLb" prefHeight="89.0" prefWidth="361.0" styleClass="error_label" text="Error" textFill="RED" wrapText="true">
                <font>
-                  <Font name="System Bold" size="24.0" />
+                  <Font name="System Bold" size="18.0" />
                </font>
             </Label>
          </children>
